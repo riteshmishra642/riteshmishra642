@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Ritesh Mishra 👋
 
-<!--
-**riteshmishra642/riteshmishra642** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Technology Graduate passionate about AI Content Evaluation, Quality Assurance, and Large Language Models (LLMs).
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Git & GitHub
+- Content Evaluation
+- Quality Assurance
+- Prompt Analysis
+- Documentation
+- Analytical Thinking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- AI Model Evaluation
+- LLM Post-Training
+- Data Annotation
+- Quality Review
+- AI/ML Technologies
+
+## Currently Learning
+- LLM Evaluation Workflows
+- Prompt Engineering
+- AI Quality Assurance
+
+📍 Gwalior, Madhya Pradesh
